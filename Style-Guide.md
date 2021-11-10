@@ -1,10 +1,15 @@
 # Naming Guide
+
 ## HTML
+- Use double quotes.
+- All id's should start with "#". Class/id names should be lowercased with hyphens between words. (Example: `variable-name`)
 
 ## CSS
+- Add semicolons after every property, including the last one.
 
 ## JavaScript
-
+- Use single quotes.
+- Variable names should be camel-cased. (Example: `variableName`)
 
 # Formatter and Prettier Setups
 Inside VSCode, you can use the Format Document command `Shift+Alt+F` to format the entire file or Format Selection `Ctrl+K Ctrl+F` to just format the selected text. Alternatively, you can enable formatting the entire file whenever you save by going to VSCode Settings > Formatting and enable **Format on Save**.
