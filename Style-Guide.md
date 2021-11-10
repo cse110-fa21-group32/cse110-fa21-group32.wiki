@@ -10,6 +10,7 @@
 ## JavaScript
 - Use single quotes.
 - Variable names should be camel-cased. (Example: `variableName`)
+- AirBnB Style Guide: https://github.com/airbnb/javascript
 
 # Formatter and Prettier Setups
 Inside VSCode, you can use the Format Document command `Shift+Alt+F` to format the entire file or Format Selection `Ctrl+K Ctrl+F` to just format the selected text. Alternatively, you can enable formatting the entire file whenever you save by going to VSCode Settings > Formatting and enable **Format on Save**.
