@@ -18,8 +18,8 @@
 
 - Do pipeline first then app second
     - e) content pieces - HTML, CSS, JavaScript, JSON, images (media), JavaScript, PHP -> make sure each of these pieces are quality before putting together
-        - HTML: validation, formatting, linting, optimization (minification removes whitespace, comments) ==> /dist
-        - CSS: transform (sccs, sas), formatting, linting, validation, optimization
-        - JS: transform (TypeScript, ES5 vs ES6), format, lint, validate, optimize, **UNIT TESTING**, complexity check (score output ABC)
-        - Media: image format, image size, optimization (compression - should you be doing this?)
-    - f) 
+        - e) HTML: validation, formatting, linting, optimization (minification removes whitespace, comments) ==> /dist
+        - f) CSS: transform (sccs, sas), formatting, linting, validation, optimization
+        - g) Media: image format, image size, optimization (compression - should you be doing this? tools to auto-optimize images)
+        - h) JS: transform (TypeScript, ES5 vs ES6), format, lint, validate, optimize, **UNIT TESTING**, complexity check (score output ABC)
+    - i) Assemble: DOM automation, pixel testing, accessibility checking, speed checking, human validation, deploy live
