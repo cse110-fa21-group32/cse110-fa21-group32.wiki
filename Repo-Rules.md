@@ -24,3 +24,19 @@
         - h) JS: transform (TypeScript, ES5 vs ES6), format, lint, validate, optimize, **UNIT TESTING**, complexity check (score output ABC)
     - i) Assemble: DOM automation, pixel testing, accessibility checking, speed checking, human validation, deploy live
     - DocGen - auto documentation generation for JS... could generate documents for all of files
+
+- App
+    - a) Stub the flow & the files
+        - Think about what your URL paths are going to be, map to specific JS files (stub files out)
+        - Put a comment at the top saying this is a file for X
+    - b) Stub the components
+        - Can build out the components in the same incremental fashion
+    - c) Click and see interface (maybe with hard-coded data) - looks like rough wireframe ==> can shape down Pipeline i)
+    - d) Implement incrementally by feature importance - think about data layer and component layer
+        - Will take some days to get to d)
+
+- Playstyle: mob --> pair --> solo
+    - Mob: all coming together to flesh out code - quick win is to find a time to get together for 1 hour, all work together on the same time on the same thing
+        - Hopefully everyone is learning the style, going to get tedious but everyone will know what's going on
+        - Going to require that you have team agreement on this stuff (e.g. linting, styling)
+    - Pair: working on a feature together - suggested to do pair programming
