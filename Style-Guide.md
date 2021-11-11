@@ -20,7 +20,7 @@ Please install the following VSCode extensions using the provided links or by se
 
 - CSS: ["CSS Formatter"](https://marketplace.visualstudio.com/items?itemName=aeschli.vscode-css-formatter)
 
-- JavaScript:["Prettier"](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+- JavaScript: ["Prettier"](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
 ## Settings.json
 To locate your `settings.json` file, in VSCode do `Ctrl+,` and then type in `settings.json` and the file should pop up in the results. If you still have trouble, then the path to `settings.json` can be found [here](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations), since it depends on your OS.
