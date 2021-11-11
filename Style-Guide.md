@@ -13,20 +13,19 @@
 - AirBnB Style Guide: https://github.com/airbnb/javascript
 
 # Formatter and Prettier Setups
-Inside VSCode, you can use the Format Document command `Shift+Alt+F` to format the entire file or Format Selection `Ctrl+K Ctrl+F` to just format the selected text. Alternatively, you can enable formatting the entire file whenever you save by going to VSCode Settings > Formatting and enable **Format on Save**.
-
-## HTML
-- Install ["HTML CSS Support"](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-html-css) extension on VSCode.
-
+## Installing VSCode Extensions
+Please install the following VSCode extensions using the provided links or by searching in the extensions tab.
+- HTML: ["HTML CSS Support"](https://marketplace.visualstudio.com/items?itemName=ecmel.vscode-html-css)
     - Reference: https://code.visualstudio.com/docs/languages/html
 
-## CSS
-- Install ["CSS Formatter"](https://marketplace.visualstudio.com/items?itemName=aeschli.vscode-css-formatter) extension on VSCode.
+- CSS: ["CSS Formatter"](https://marketplace.visualstudio.com/items?itemName=aeschli.vscode-css-formatter)
 
-## JavaScript
-- Install ["Prettier"](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+- JavaScript:["Prettier"](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
 ## Settings.json
+To locate your `settings.json` file, in VSCode do `Ctrl+,` and then type in `settings.json` and the file should pop up in the results. If you still have trouble, then the path to `settings.json` can be found [here](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations), since it depends on your OS.
+
+Copy and paste the below into your `settings.json` file. This should trigger the formatting whenever you save your file, and also sets the default formatters to the extensions we want to use. By default, Prettier uses double quotes for JavaScript (which conflicts with ESLint's AirBNB style) therefore we change Prettier to use single quotes.
 ```
 "editor.formatOnSave": true,
 "[javascript]": {
