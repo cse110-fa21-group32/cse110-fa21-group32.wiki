@@ -24,3 +24,19 @@ Inside VSCode, you can use the Format Document command `Shift+Alt+F` to format t
 - Install ["CSS Formatter"](https://marketplace.visualstudio.com/items?itemName=aeschli.vscode-css-formatter) extension on VSCode.
 
 ## JavaScript
+- Install ["Prettier"](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
+
+## Settings.json
+```
+"editor.formatOnSave": true,
+"[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+},
+"[html]": {
+    "editor.defaultFormatter": "vscode.html-language-features"
+},
+"[css]": {
+    "editor.defaultFormatter": "aeschli.vscode-css-formatter"
+},
+"prettier.singleQuote": true
+```
