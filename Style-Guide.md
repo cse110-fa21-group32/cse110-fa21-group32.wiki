@@ -23,7 +23,7 @@ Please install the following VSCode extensions using the provided links or by se
 - JavaScript: ["Prettier"](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
 ## Settings.json
-To locate your `settings.json` file, in VSCode do `Ctrl+,` and then type in `settings.json` and the file should pop up in the results. If you still have trouble, then the path to `settings.json` can be found [here](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations), since it depends on your OS.
+To find the `settings.json` file, in VSCode press `Ctrl + Shift + P` and search for "Preferences: Open Settings (JSON)". This should bring up an editing window for `settings.json`. If you still have trouble, then the path to `settings.json` can be found [here](https://code.visualstudio.com/docs/getstarted/settings#_settings-file-locations), since it depends on your OS.
 
 Copy and paste the below into your `settings.json` file. This should trigger the formatting whenever you save your file, and also sets the default formatters to the extensions we want to use. By default, Prettier uses double quotes for JavaScript (which conflicts with ESLint's AirBNB style) therefore we change Prettier to use single quotes.
 ```
@@ -37,5 +37,8 @@ Copy and paste the below into your `settings.json` file. This should trigger the
 "[css]": {
     "editor.defaultFormatter": "aeschli.vscode-css-formatter"
 },
-"prettier.singleQuote": true
+"[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+},
+"prettier.singleQuote": true,
 ```
