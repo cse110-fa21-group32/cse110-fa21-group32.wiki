@@ -17,7 +17,7 @@ For the example: do the following in `/prototype/jasmine-test`.
 
 For the source: do the following in `/test`.
 
-Run `npm install --save-dev jasmine` in the indicated directory. This should create a directory called `node_modules` that contains the Jasmine libraries.
+Run `npm install --save-dev jasmine` in the indicated directory. This should create a directory called `node_modules` that contains the Jasmine libraries. Then run `jasmine init` in the same directory.
 
 **IMPORTANT:** Create a .gitignore in the root of your project directory with `node_modules` in it to prevent committing hundreds of files to our repo.
 
