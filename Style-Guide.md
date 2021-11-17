@@ -41,5 +41,5 @@ Copy and paste the below into your `settings.json` file. This should trigger the
 "[json]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
 },
-"prettier.singleQuote": true,
+"files.insertFinalNewline": true,
 ```
