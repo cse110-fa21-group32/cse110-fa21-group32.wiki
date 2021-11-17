@@ -11,6 +11,7 @@
 - Use single quotes.
 - Variable names should be camel-cased. (Example: `variableName`)
 - AirBnB Style Guide: https://github.com/airbnb/javascript
+- Comment Javadoc Guide: https://en.wikipedia.org/wiki/JSDoc (only use @param and @return tags where applicable for functions)
 
 # Formatter and Prettier Setups
 ## Installing VSCode Extensions
