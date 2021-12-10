@@ -10,7 +10,7 @@ There's a few steps leading up to deployment for our app. First off, the app can
 # Backend
 The backend for our app continuously runs on AWS and is centered around a Flask app. Contact one of our backend team members (Ke in particular) for AWS credentials. In any case, the build process begins for the backend is first pulling the most recent files from the repo. After that, here are the commands that can be used in an AWS terminal to run `app.py` continuously in the background (assuming you are in the repo folder on AWS):
 
-1. `sudo nohup python3 source/backend/app.py & screen -d`
+1. `sudo nohup python3 source/backend/app.py`
 2. `screen -d`
 
 After that, run `ps -a` and you should see two Python3 processes running.
