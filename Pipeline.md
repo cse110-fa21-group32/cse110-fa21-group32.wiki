@@ -7,7 +7,6 @@
 
 ## CSS
 - Linter: https://www.npmjs.com/package/stylelint-config-prettier
-- 
 
 ## JavaScript
 - NodeJS Setup: https://github.com/marketplace/actions/setup-node-js-environment
